@@ -1,8 +1,8 @@
 ---
-title: 'How to Operate Cloud Infrastructure Through MCP (2026): A Day 2 Delegation
-  Matrix, Server Guardrails, and the Approval Layers That Stop a Bad Action'
-link: https://controlplane.com/blog/post/operate-cloud-infrastructure-through-mcp
-published: '2026-11-20'
+title: The Best Alternatives to Building an Internal Developer Platform on Kubernetes
+  (2026)
+link: https://controlplane.com/blog/post/alternatives-building-internal-developer-platform-kubernetes
+published: '2026-12-01'
 provider: controlplane
 repo: https://github.com/api-evangelist/controlplane
 domain: controlplane.com
